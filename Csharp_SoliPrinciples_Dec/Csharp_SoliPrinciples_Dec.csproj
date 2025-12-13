@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>Csharp_SoliPrinciples_Dec.Program5</StartupObject>
+    <StartupObject>ProgramA</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -48,6 +48,7 @@
   <ItemGroup>
     <Compile Include="1.S-%28SRP%29\WithoutSRP.cs" />
     <Compile Include="1.S-%28SRP%29\WithSRP.cs" />
+    <Compile Include="1.S-%28SRP%29\WIthSRP_Prac.cs" />
     <Compile Include="2.O-%28OCP%29\WithOCP.cs" />
     <Compile Include="2.O-%28OCP%29\WithOCP_Prac.cs" />
     <Compile Include="2.O-%28OCP%29\WithoutOCP.cs" />
